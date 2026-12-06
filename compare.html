@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI 模型对比与选择指南——按编程、写作、学习等场景找到适合你的模型。">
+  <title>对比选择 - AI 模型大观</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="AI 模型大观站标">AI 模型大观</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单">☰</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="history.html">发展历程</a></li>
+          <li><a href="models.html">代表模型</a></li>
+          <li><a href="compare.html" class="active">对比选择</a></li>
+          <li><a href="gallery.html">应用图库</a></li>
+          <li><a href="glossary.html">术语表</a></li>
+          <li><a href="ethics.html">使用规范</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>对比与选择</h1>
+        <p>没有"最好"的模型，只有"更适合你"的模型。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">七大模型对比</h2>
+        <p class="section-sub">按你最关心的维度横向比较</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>模型</th>
+                <th>开发机构</th>
+                <th>开放程度</th>
+                <th>多模态</th>
+                <th>上下文长度（示意）</th>
+                <th>典型适用场景</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GPT</strong></td>
+                <td>OpenAI</td>
+                <td>闭源</td>
+                <td>支持</td>
+                <td>十万词级</td>
+                <td>综合对话、多模态、编程、推理任务</td>
+              </tr>
+              <tr>
+                <td><strong>Claude</strong></td>
+                <td>Anthropic</td>
+                <td>闭源</td>
+                <td>支持</td>
+                <td>十万至百万词级</td>
+                <td>长文档分析、代码开发、安全敏感的对话</td>
+              </tr>
+              <tr>
+                <td><strong>Gemini</strong></td>
+                <td>Google DeepMind</td>
+                <td>闭源</td>
+                <td>原生支持</td>
+                <td>百万词级</td>
+                <td>多模态理解、超长资料分析、谷歌生态内使用</td>
+              </tr>
+              <tr>
+                <td><strong>DeepSeek</strong></td>
+                <td>深度求索</td>
+                <td>开源</td>
+                <td>支持</td>
+                <td>百万字级</td>
+                <td>免费深度推理、长文处理、本地研究</td>
+              </tr>
+              <tr>
+                <td><strong>Llama</strong></td>
+                <td>Meta</td>
+                <td>开放权重</td>
+                <td>视觉原生</td>
+                <td>百万 token 级</td>
+                <td>研究复现、自部署、定制微调</td>
+              </tr>
+              <tr>
+                <td><strong>通义千问</strong></td>
+                <td>阿里云</td>
+                <td>开源</td>
+                <td>支持</td>
+                <td>百万 token 级</td>
+                <td>中文任务、应用开发、本地部署</td>
+              </tr>
+              <tr>
+                <td><strong>豆包</strong></td>
+                <td>字节跳动</td>
+                <td>闭源</td>
+                <td>支持</td>
+                <td>十万词级</td>
+                <td>日常中文使用、写作、图像、语音</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">按场景怎么选</h2>
+        <p class="section-sub">四条实用建议（基于公开口碑，仅供参考）</p>
+        <div class="grid grid-2">
+          <div class="card">
+            <img class="card-icon" src="images/scene-code.svg" alt="编程图标">
+            <h3>编程开发</h3>
+            <p>可以优先了解 <strong>Claude、GPT 与 DeepSeek</strong>：前两者在代码生成与解释上的口碑成熟，DeepSeek 则以免费和高性价比见长，适合学生日常使用。</p>
+          </div>
+          <div class="card">
+            <img class="card-icon" src="images/scene-writing.svg" alt="写作图标">
+            <h3>中文写作</h3>
+            <p>优先考虑 <strong>豆包、通义千问与 DeepSeek</strong>：中文语感自然、使用门槛低，适合文案润色、邮件与作业辅助。</p>
+          </div>
+          <div class="card">
+            <img class="card-icon" src="images/scene-study.svg" alt="学习图标">
+            <h3>学习答疑</h3>
+            <p><strong>免费可用的模型</strong>是第一选择：DeepSeek、豆包、通义千问都提供免费额度，答疑、概念讲解、例题练习完全够用。</p>
+          </div>
+          <div class="card">
+            <img class="card-icon" src="images/scene-research.svg" alt="科研图标">
+            <h3>自建应用与研究</h3>
+            <p>选 <strong>开源模型</strong>：Llama、Qwen、DeepSeek 均开放权重，可以本地部署、微调和研究，不受接口限制。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">上下文长度：为什么重要</h2>
+        <p class="section-sub">上下文窗口决定模型一次能"记住"多少内容</p>
+        <div class="card">
+          <img src="images/context-chart.svg" alt="上下文窗口长度演进对比示意图">
+          <p>上下文窗口越大，模型一次能读入的资料越多：从早期的几百词，到如今能把整本书、整个代码仓库"一次读完"。这也是近年各家模型竞争最激烈的指标之一。</p>
+        </div>
+        <p class="note note-warn"><strong>提醒：</strong>本页对比为科普性概括，模型能力迭代很快，具体参数请以各厂商官方文档为准；选择建议仅基于公开口碑，不代表任何权威结论。信息截至 2026 年 12 月。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>AI 模型大观</h4>
+        <p>一份面向初学者的人工智能大模型科普网站，介绍知名 AI 模型的发展历程、代表作品与应用场景。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="history.html">发展历程</a></li>
+          <li><a href="models.html">代表模型</a></li>
+          <li><a href="gallery.html">应用图库</a></li>
+          <li><a href="glossary.html">术语表</a></li>
+          <li><a href="ethics.html">使用规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <p>本网站为《计算机基础》课程设计作品，信息截至 2026 年 12 月，仅供学习交流；写得不周的地方欢迎指正。</p>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <p>© <span id="year">2026</span> AI 模型大观 · 计算机基础课程设计作品</p>
+    </div>
+  </footer>
+
+  <button id="backTop" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

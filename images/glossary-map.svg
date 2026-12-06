@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="AI 术语分类导览图">
+  <defs>
+    <linearGradient id="gh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <text x="20" y="26" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1e293b">12 个高频术语，按用途分四类</text>
+
+  <!-- 基础概念 -->
+  <rect x="20" y="44" width="140" height="182" rx="12" fill="#f8fafc" stroke="#c7d2fe"/>
+  <rect x="20" y="44" width="140" height="36" rx="12" fill="url(#gh)"/>
+  <text x="90" y="68" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">基础概念</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#475569" text-anchor="middle">
+    <text x="90" y="104">大模型 LLM</text>
+    <text x="90" y="128">参数</text>
+    <text x="90" y="152">Token 词元</text>
+    <text x="90" y="176">上下文窗口</text>
+    <text x="90" y="200">多模态</text>
+  </g>
+
+  <!-- 训练相关 -->
+  <rect x="175" y="44" width="140" height="182" rx="12" fill="#f8fafc" stroke="#c7d2fe"/>
+  <rect x="175" y="44" width="140" height="36" rx="12" fill="url(#gh)"/>
+  <text x="245" y="68" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">训练相关</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#475569" text-anchor="middle">
+    <text x="245" y="104">预训练</text>
+    <text x="245" y="128">微调</text>
+    <text x="245" y="152">蒸馏</text>
+    <text x="245" y="176">开源权重</text>
+  </g>
+
+  <!-- 使用相关 -->
+  <rect x="330" y="44" width="140" height="182" rx="12" fill="#f8fafc" stroke="#c7d2fe"/>
+  <rect x="330" y="44" width="140" height="36" rx="12" fill="url(#gh)"/>
+  <text x="400" y="68" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">使用相关</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#475569" text-anchor="middle">
+    <text x="400" y="104">提示词</text>
+    <text x="400" y="128">推理</text>
+    <text x="400" y="152">幻觉</text>
+    <text x="400" y="176">多轮对话</text>
+  </g>
+
+  <!-- 注意点 -->
+  <rect x="485" y="44" width="140" height="182" rx="12" fill="#fff7ed" stroke="#fed7aa"/>
+  <rect x="485" y="44" width="140" height="36" rx="12" fill="#f59e0b"/>
+  <text x="555" y="68" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">记住这三条</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#92400e" text-anchor="middle">
+    <text x="555" y="104">先核实，再使用</text>
+    <text x="555" y="128">隐私信息不上传</text>
+    <text x="555" y="152">作业要自己完成</text>
+    <text x="555" y="176">判断权在自己</text>
+  </g>
+</svg>

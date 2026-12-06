@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="上下文窗口长度对比示意图">
+  <defs>
+    <linearGradient id="cb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="30" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#1e293b">上下文窗口长度演进（相对长度示意）</text>
+
+  <text x="24" y="64" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#64748b">早期语言模型（约 1 千词）</text>
+  <rect x="330" y="48" width="60" height="22" rx="6" fill="url(#cb)"/>
+
+  <text x="24" y="114" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#64748b">GPT-3 一代（数千词级）</text>
+  <rect x="330" y="98" width="150" height="22" rx="6" fill="url(#cb)"/>
+
+  <text x="24" y="164" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#64748b">GPT-4 / Claude 3 一代（十万词级）</text>
+  <rect x="330" y="148" width="290" height="22" rx="6" fill="url(#cb)"/>
+
+  <text x="24" y="214" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#64748b">Llama 4 / Qwen3 一代（百万 token 级）</text>
+  <rect x="330" y="198" width="390" height="22" rx="6" fill="url(#cb)"/>
+
+  <text x="24" y="264" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#64748b">Gemini 2.5 / DeepSeek V4 一代（超长上下文）</text>
+  <rect x="330" y="248" width="460" height="22" rx="6" fill="url(#cb)"/>
+
+  <line x1="330" y1="286" x2="330" y2="300" stroke="#94a3b8"/>
+  <line x1="790" y1="286" x2="790" y2="300" stroke="#94a3b8"/>
+  <text x="24" y="322" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#94a3b8">※ 相对长度示意，非精确数值；不同厂商统计口径不一，以官方文档为准（信息截至 2026 年 12 月）</text>
+</svg>

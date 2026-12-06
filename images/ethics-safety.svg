@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-label="使用 AI 前的三个自检问题示意图">
+  <defs>
+    <marker id="ea" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#94a3b8"/>
+    </marker>
+    <linearGradient id="eg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 步骤圆点 -->
+  <circle cx="90" cy="72" r="32" fill="url(#eg)"/>
+  <text x="90" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <circle cx="250" cy="72" r="32" fill="url(#eg)"/>
+  <text x="250" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <circle cx="410" cy="72" r="32" fill="url(#eg)"/>
+  <text x="410" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+
+  <!-- 箭头 -->
+  <g stroke="#94a3b8" stroke-width="2.5" marker-end="url(#ea)">
+    <line x1="126" y1="72" x2="212" y2="72"/>
+    <line x1="286" y1="72" x2="372" y2="72"/>
+    <line x1="446" y1="72" x2="506" y2="72"/>
+  </g>
+
+  <!-- 结论 -->
+  <rect x="520" y="44" width="104" height="56" rx="12" fill="#ecfdf3" stroke="#86efac"/>
+  <text x="572" y="78" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#16a34a" text-anchor="middle">安心使用</text>
+
+  <!-- 说明文字 -->
+  <g font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#475569" text-anchor="middle">
+    <text x="90" y="136">这段内容能公开吗？</text>
+    <text x="250" y="136">这个结果我核实了吗？</text>
+    <text x="410" y="136">这是我自己的判断吗？</text>
+  </g>
+  <text x="572" y="136" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">三问全过再动手</text>
+  <text x="20" y="170" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#94a3b8">※ 一分钟自检，可避免绝大多数误用：泄密、信谣、抄作业。</text>
+</svg>
